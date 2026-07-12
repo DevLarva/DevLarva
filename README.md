@@ -36,33 +36,6 @@
 
 </br>
 
-## 📲 Project
-- [**JUDA**](https://github.com/JUDA-Hrmi/JUDA)  `iOS` `SwiftUI` `ETC` </br>
-2024.02 - 2023.03  </br>
-openAI를 통해 오늘의 날씨에 어울리는 ‘술 - 음식’ 조합을 사용자에게 추천  </br></br>
-- [**밥먹공**](https://github.com/DevLarva/Demo-Day)  `iOS` `SwiftUI` `ETC` </br>
-2023.06 - 2023.09  </br>
-우리 학교 주변 맛집 모음 서비스  </br></br>
-- [**WithPet**](https://github.com/ProjectInTheClass/FitPet)  `iOS` `SwiftUI` `WebKit` </br>
-2023.01 - 2023.07  </br>
-자신과 가장 잘 맞는 동물을 추천해주는 반려 동물 추천 App  </br>
-[**앱스토어에서 바로 보기**](https://apps.apple.com/kr/app/위드펫-withpet/id6450793840)  </br></br>
 
-- [**Gold Apple**](https://github.com/GNU-CS22-Golden-Apple)  `Android` `Python` </br>
-2022.02 - 2022.08  </br>
-인공지능을 활용한 농산물 구매 도움 서비스  </br></br>
-- [**동네**](https://github.com/SWP-DongNae)  `Android` </br>
-2021.03 - 2021.07  </br>
-경상대학교 교내 동아리들을 소개하고 소통 커뮤니티가 있는 APP </br></br>
-
-## 💻 STACK
-</div>
-  <div align=center> 
-<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=Swift&logoColor=white">
-<img src="https://img.shields.io/badge/Xcode-47EFB?style=for-the-badge&logo=xcode&logoColor=white">
-<img src="https://img.shields.io/badge/ios-000000?style=for-the-badge&logo=ios&logoColor=white">
-<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=Notion&logoColor=white">
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=DevLarva&show_icons=true&theme=shades-of-purple)
 
 </div>
